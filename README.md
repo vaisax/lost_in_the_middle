@@ -140,11 +140,11 @@ Conducted as part of research at **Mavera** - AI-powered document processing for
 **Date**: January 2026  
 **Original Paper**: [Lost in the Middle (Liu et al., 2023)](https://arxiv.org/pdf/2307.03172)
 
-## 📄 License
+##  License
 
 MIT License - feel free to use for research and educational purposes.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! Feel free to:
 - Report bugs
