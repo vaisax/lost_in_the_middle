@@ -1,0 +1,523 @@
+{
+  "extraction_date": "2026-01-27T23:13:57.269621",
+  "claude_manual": {
+    "model": "claude",
+    "model_id": "manual_extraction",
+    "success": true,
+    "events": [
+      {
+        "date": "2023-08-30",
+        "description": "Initial epididymo-orchitis at Vårdcentral Perstorp (delayed diagnosis)",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-10-05",
+        "description": "Patient admitted for surgery (inferred from pathology specimen date)",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-10-11",
+        "description": "Microbiology results - No bacterial growth in cultures",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-10-16",
+        "description": "PAD ordered/processed",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-10-17",
+        "description": "Pathology results - Acute orchitis with abscess and perforation, acute epididymitis",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-10-24",
+        "description": "Administrative note - Patient informed of pathology results",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-12-07",
+        "description": "Testosterone result: 8.2 (low), follow-up planned",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2023-12-12",
+        "description": "Phone consultation - Patient reports depression, fatigue, lack of energy",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-01-18",
+        "description": "Patient follow-up call - Persistent symptoms",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-01-25",
+        "description": "Phone consultation - Worsening symptoms, elevated LH, MRI skull ordered",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-03-08",
+        "description": "MRI performed (date from later reference)",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-03-11",
+        "description": "MRI results reviewed - Small pituitary, elevated LH, referral to endocrinology",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-03-12",
+        "description": "Consultation request sent to endocrinology",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-03-15",
+        "description": "Referral forwarded to Medicine clinic Hässleholm, patient informed",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-03-20",
+        "description": "Administrative note - Reviewed referral assessment",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-04-15",
+        "description": "First endocrine visit - Diagnosis: Hypergonadotropic hypogonadism, Cialis prescribed",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-04-16",
+        "description": "Visit note signed",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-04-17",
+        "description": "Tostrex Gel 2% prescribed, treatment initiated with 6 pump doses daily",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-04-24",
+        "description": "Lab results reviewed - Incorrect timing, treatment plan adjusted",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-05-17",
+        "description": "Cortisol follow-up: 294 (normal)",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-05-23",
+        "description": "Medical records request from insurance (LOF)",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-08",
+        "description": "Note signed regarding cortisol results",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-11",
+        "description": "Lab results - Hb increased 162→172, EVF 0.48→0.52, continue treatment",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-12",
+        "description": "Patient letter sent",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-18",
+        "description": "Medical records request from insurance (LOF) - second request",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-19",
+        "description": "Patient calls with new symptoms: nausea, headache, sweating",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-26",
+        "description": "Lab results review note completed",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-06-28",
+        "description": "Tostrex prescription renewed, phone appointment scheduled",
+        "source_document": "doc1"
+      },
+      {
+        "date": "2024-07-01",
+        "description": "Administrative note signed",
+        "source_document": "doc1"
+      },
+      {
+        "date": "1990-02-05",
+        "description": "Doctor visit - Headache after skiing accident 3 months prior, Diagnosis: G443 Chronic post-traumatic headache",
+        "source_document": "doc2"
+      },
+      {
+        "date": "1995-02-21",
+        "description": "Doctor visit - Chest pain after bicycle fall, bruising over lower ribs, Diagnosis: S200 Contusion of chest",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2001-05-10",
+        "description": "Orthopedic visit - Fell with bicycle, hit shoulder, X-ray ordered, suspected rotator cuff syndrome",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2001-05-17",
+        "description": "Follow-up - X-ray shows no fracture, physiotherapy initiated, Diagnosis: M751 Rotator cuff syndrome right shoulder",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2001-07-01",
+        "description": "Doctor visit - Soft mobile lump on right forearm (6 months duration), excision performed, Diagnosis: D17.1 Benign lipomatous neoplasm",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2004-09-15",
+        "description": "Doctor visit - Cough, sore throat, low-grade fever for 3 days, blood tests ordered, Diagnosis: J069 Acute upper respiratory infection",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2005-03-22",
+        "description": "Doctor visit - Symptoms continued (date unclear, partial data)",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2005-03-29",
+        "description": "Follow-up - Blood test results review, normal leukocytes, slightly elevated CRP, viral infection confirmed, Diagnosis: J069 Acute upper respiratory infection",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2021-09-27_10:20",
+        "description": "Lab tests - Blood panel including SR, CRP, complete blood count, electrolytes, lipids, TSH",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2021-09-27_11:30",
+        "description": "Lab tests - Additional blood work",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2022-02-15",
+        "description": "Lab tests - Follow-up blood work",
+        "source_document": "doc2"
+      },
+      {
+        "date": "2021-01-06",
+        "description": "ER visit - Right wrist pain after skiing fall, distal radius fracture with 20° dorsal displacement, reduced and casted, Diagnosis: S525 Fracture lower right radius",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-01-13",
+        "description": "Fracture began to collapse (mentioned in later note)",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-03-03",
+        "description": "Doctor visit - Fracture collapsed to 46° dorsal angle, corrective osteotomy planned within 3-4 weeks, Diagnosis: S525",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-03-24",
+        "description": "Surgery - Corrective osteotomy with volar DVR plate and screws, Hydrocet bone graft used, admitted for severe post-op pain",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-03-28",
+        "description": "Discharge from hospital after surgery, pain management with OxyContin, OxyNorm, Paracetamol",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-03-29",
+        "description": "Patient discharged home",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-05-10",
+        "description": "Follow-up visit - 6 weeks post-op, significant improvement, ROM restored, CT shows adequate position, Diagnosis: S525",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2021-06-25",
+        "description": "Occupational therapy - 6 weeks post-op rehab, good mobility, reduced grip strength (9kg right vs 26kg left)",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2022-03-08",
+        "description": "CBCT scan performed",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2022-03-14",
+        "description": "One-year follow-up - Successful result, grip strength improved to 20.8kg (right) vs 31kg (left), Diagnosis: S525",
+        "source_document": "doc3"
+      },
+      {
+        "date": "2004-08-13",
+        "description": "X-ray referral - 3-month post-op check for cervical spine surgery C3-C4 and C5-C6 (different patient: Erik Blue)",
+        "source_document": "doc3"
+      }
+    ],
+    "event_count": 51,
+    "events_by_doc": {
+      "doc1": 29,
+      "doc2": 11,
+      "doc3": 11
+    }
+  },
+  "llm_extractions": {
+    "qwen3": {
+      "model": "qwen3",
+      "model_id": "qwen/qwen3-14b",
+      "success": true,
+      "events": [
+        {
+          "date": "2023-08-30",
+          "event_type": "diagnosis",
+          "description": "Testikulär inflammation",
+          "details": "Bitestikelninflammation vid Vårdcentral Perstorp"
+        },
+        {
+          "date": "2024-04-15 15:28",
+          "event_type": "visit",
+          "description": "Endokrinmottagning",
+          "details": "Kontaktorsak: Hypergonadotrop hypogonadism"
+        },
+        {
+          "date": "2024-04-17 14:47",
+          "event_type": "prescription",
+          "description": "Tostrex Gel 2%",
+          "details": "Testosteronbehandling"
+        },
+        {
+          "date": "2024-04-17 14:59",
+          "event_type": "note",
+          "description": "Provtagning vid 15:40",
+          "details": "Testosteron 15, LH 12, Kortisol 179"
+        },
+        {
+          "date": "2024-04-17 15:01",
+          "event_type": "letter",
+          "description": "Brev till patient",
+          "details": "Information om behandling och provtagning"
+        },
+        {
+          "date": "2024-05-17 19:37",
+          "event_type": "note",
+          "description": "Kortisolvärde kontrollerat",
+          "details": "Kortisolvärde 294 (normalt)"
+        },
+        {
+          "date": "2024-06-11 19:55",
+          "event_type": "letter",
+          "description": "Brev till patient",
+          "details": "Information om behandling"
+        },
+        {
+          "date": "2024-06-11 19:58",
+          "event_type": "note",
+          "description": "Testosteronvärde uppdaterat",
+          "details": "Testosteron 15 (taget klockan 8), LH/FSH sjunkit"
+        },
+        {
+          "date": "2024-06-28 13:34",
+          "event_type": "prescription",
+          "description": "Tostrex Gel 2%",
+          "details": "Fel läkemedel/vara/styrka/dosering"
+        },
+        {
+          "date": "2024-06-28 13:36",
+          "event_type": "prescription",
+          "description": "Tostrex Gel 2%",
+          "details": "Korrekt dosering"
+        },
+        {
+          "date": "2024-06-28 16:02",
+          "event_type": "letter",
+          "description": "Brev till patient",
+          "details": "Information om behandling"
+        },
+        {
+          "date": "1990-02-05 18:15",
+          "event_type": "visit",
+          "description": "Huvudvärk efter skidolycka",
+          "details": "G443, Kronisk posttraumatisk huvudvärk"
+        },
+        {
+          "date": "1995-02-21",
+          "event_type": "visit",
+          "description": "Bröstskada efter cykelolycka",
+          "details": "S200, Kontusion av bröstet"
+        },
+        {
+          "date": "2001-05-10",
+          "event_type": "visit",
+          "description": "Skuldrasår efter cykelolycka",
+          "details": "M751, Rotacuffssyndrom"
+        },
+        {
+          "date": "2001-05-17 14:46",
+          "event_type": "visit",
+          "description": "Skuldrakontroll",
+          "details": "M751, Rotacuffssyndrom"
+        },
+        {
+          "date": "2001-07-01 11:15",
+          "event_type": "procedure",
+          "description": "Excision av lipom",
+          "details": "D17.1, Benign lipomatös neoplasm"
+        },
+        {
+          "date": "2004-09-15 16:20",
+          "event_type": "visit",
+          "description": "Halsont och hosta",
+          "details": "J069, Akut övre luftvägsinfektion"
+        },
+        {
+          "date": "2005-03-29 15:00",
+          "event_type": "diagnosis",
+          "description": "Akut övre luftvägsinfektion",
+          "details": "J069"
+        },
+        {
+          "date": "2021-01-06 18:15",
+          "event_type": "visit",
+          "description": "Handledsskada efter fall",
+          "details": "S525, Fraktur på nedre delen av höger radius"
+        },
+        {
+          "date": "2021-03-03 09:17",
+          "event_type": "visit",
+          "description": "Frakturkontroll",
+          "details": "S525, Fraktur på nedre delen av höger radius"
+        },
+        {
+          "date": "2021-03-24 11:56",
+          "event_type": "procedure",
+          "description": "Osteosyntes av radiusfraktur",
+          "details": "NCJ69, TNC32"
+        },
+        {
+          "date": "2021-03-28 08:59",
+          "event_type": "visit",
+          "description": "Postoperativ vård",
+          "details": "M796C, Postoperativ smärta"
+        },
+        {
+          "date": "2021-05-10 15:05",
+          "event_type": "visit",
+          "description": "Följup efter osteotomi",
+          "details": "S525, Fraktur på nedre delen av radius"
+        },
+        {
+          "date": "2021-06-25 10:30",
+          "event_type": "visit",
+          "description": "Arbetsterapi",
+          "details": "Nedsatt styrka i höger hand"
+        },
+        {
+          "date": "2022-03-14 12:45",
+          "event_type": "visit",
+          "description": "Årskontroll efter osteotomi",
+          "details": "S525, Fraktur på nedre delen av radius"
+        },
+        {
+          "date": "2004-08-00",
+          "event_type": "imaging",
+          "description": "DT halsrygg",
+          "details": "3-månaderskontroll efter diskektomi C3-C4/C5-C6"
+        }
+      ],
+      "event_count": 26,
+      "response_time_ms": 121553.05409431458,
+      "raw_response": "[{\"date\":\"2023-08-30\",\"event_type\":\"diagnosis\",\"description\":\"Testikulär inflammation\",\"details\":\"Bitestikelninflammation vid Vårdcentral Perstorp\"},{\"date\":\"2024-04-15 15:28\",\"event_type\":\"visit\",\"description\":\"Endokrinmottagning\",\"details\":\"Kontaktorsak: Hypergonadotrop hypogonadism\"},{\"date\":\"2024-04-17 14:47\",\"event_type\":\"prescription\",\"description\":\"Tostrex Gel 2%\",\"details\":\"Testosteronbehandling\"},{\"date\":\"2024-04-17 14:59\",\"event_type\":\"note\",\"description\":\"Provtagning vid 15:40\",\"details\":\"Testosteron 15, LH 12, Kortisol 179\"},{\"date\":\"2024-04-17 15:01\",\"event_type\":\"letter\",\"description\":\"Brev till patient\",\"details\":\"Information om behandling och provtagning\"},{\"date\":\"2024-05-17 19:37\",\"event_type\":\"note\",\"description\":\"Kortisolvärde kontrollerat\",\"details\":\"Kortisolvärde 294 (normalt)\"},{\"date\":\"2024-06-11 19:55\",\"event_type\":\"letter\",\"description\":\"Brev till patient\",\"details\":\"Information om behandling\"},{\"date\":\"2024-06-11 19:58\",\"event_type\":\"note\",\"description\":\"Test"
+    },
+    "glm4": {
+      "model": "glm4",
+      "model_id": "z-ai/glm-4.7-flash",
+      "success": false,
+      "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)",
+      "events": [],
+      "raw_response": ""
+    },
+    "olmo3": {
+      "model": "olmo3",
+      "model_id": "allenai/olmo-3-7b-instruct",
+      "success": true,
+      "events": [
+        {
+          "date": "2021-01-06T18:15:00",
+          "event_type": "diagnosis",
+          "description": "Fraktur på distal radius i höger hand med 20° dorsal vinkel",
+          "details": "Fraktur på höger radius, 20° dorsal vinkel, före operation"
+        },
+        {
+          "date": "2021-01-06T18:15:15",
+          "event_type": "procedure",
+          "description": "Röntgen",
+          "details": "Röntgen för frakturkontroll"
+        },
+        {
+          "date": "2021-03-03T09:17:00",
+          "event_type": "diagnosis",
+          "description": "Fraktur på distal radius, höger sida",
+          "details": "Diagnos S525, fraktur på nedre delen av höger radius"
+        },
+        {
+          "date": "2021-03-24T11:56:00",
+          "event_type": "procedure",
+          "description": "Operation (korrektionsosteotomi)",
+          "details": "Osteosyntesi av fraktur med volar DVR-platta, skruvar, Hydrocet"
+        },
+        {
+          "date": "2021-03-28T08:59:00",
+          "event_type": "diagnosis",
+          "description": "Postoperativ smärta i höger underarm",
+          "details": "Primär diagnos M796C, sekundär diagnos M840C"
+        },
+        {
+          "date": "2021-03-28T08:59:00",
+          "event_type": "procedure",
+          "description": "Gipsbyte",
+          "details": "Gipsbyte efter operation på 3 veckor"
+        },
+        {
+          "date": "2021-03-28T09:23:00",
+          "event_type": "diagnosis",
+          "description": "Korrektionsosteotomi success",
+          "details": "Resultat av operation, vänster radiusfraktur läkt med över 40° vinkling"
+        },
+        {
+          "date": "2021-03-28T09:23:00",
+          "event_type": "procedure",
+          "description": "Postoperativ röntgen kontroll",
+          "details": "Röntgen för kontroll efter operation"
+        },
+        {
+          "date": "2021-05-10T15:05:00",
+          "event_type": "diagnosis",
+          "description": "Betydande förbättrad handfunktion efter operation",
+          "details": "Supination 90°, pronation 80°, normal rörlighet, nedsatt greppstyrka i höger hand"
+        },
+        {
+          "date": "2022-03-14T12:45:00",
+          "event_type": "diagnosis",
+          "description": "Hudsadhesion och nedsatt greppstyrka i höger hand",
+          "details": "Hudsadhesion på distala del, nedsatt helhandstyrka, CBCT visar normal position"
+        }
+      ],
+      "event_count": 10,
+      "response_time_ms": 20593.491792678833,
+      "raw_response": "```json\n[\n  {\n    \"date\": \"2021-01-06T18:15:00\",\n    \"event_type\": \"diagnosis\",\n    \"description\": \"Fraktur på distal radius i höger hand med 20° dorsal vinkel\",\n    \"details\": \"Fraktur på höger radius, 20° dorsal vinkel, före operation\"\n  },\n  {\n    \"date\": \"2021-01-06T18:15:15\",\n    \"event_type\": \"procedure\",\n    \"description\": \"Röntgen\",\n    \"details\": \"Röntgen för frakturkontroll\"\n  },\n  {\n    \"date\": \"2021-03-03T09:17:00\",\n    \"event_type\": \"diagnosis\",\n    \"description\": \"Fraktur på distal radius, höger sida\",\n    \"details\": \"Diagnos S525, fraktur på nedre delen av höger radius\"\n  },\n  {\n    \"date\": \"2021-03-24T11:56:00\",\n    \"event_type\": \"procedure\",\n    \"description\": \"Operation (korrektionsosteotomi)\",\n    \"details\": \"Osteosyntesi av fraktur med volar DVR-platta, skruvar, Hydrocet\"\n  },\n  {\n    \"date\": \"2021-03-28T08:59:00\",\n    \"event_type\": \"diagnosis\",\n    \"description\": \"Postoperativ smärta i höger underarm\",\n    \"details\": \"Primär diagnos M796C, sekundär diagnos M840C\"\n "
+    }
+  },
+  "comparison": {
+    "claude_event_count": 51,
+    "qwen3_event_count": 26,
+    "glm4_event_count": 0,
+    "olmo3_event_count": 10
+  }
+}
